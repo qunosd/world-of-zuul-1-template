@@ -1,7 +1,29 @@
-# 忽略以下目录中的所有子目录及文件
-/out/*
-/.idea/*
+# 编译输出
+/out/
+/target/
+/build/
 
-# 忽略以下文件
+# IDE 配置
+/.idea/
+/.vscode/
 *.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+
+# 操作系统文件
 .DS_Store
+Thumbs.db
+
+# 运行期数据库
+/data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# 日志与临时文件
+*.log
+*.tmp
