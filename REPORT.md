@@ -3,6 +3,7 @@
 - 项目：World of Zuul 文本探险游戏
 - 基础仓库：`wutaise/world-of-zuul-1-template`
 - 个人仓库：<https://github.com/qunosd/world-of-zuul-1-template>
+- 提交记录：[COMMITS.md](COMMITS.md)
 - 开发方式：个人独立完成
 - 技术栈：Java 17、Maven、JUnit Jupiter、Swing、TCP Socket、SQLite、GitHub Actions
 
@@ -507,32 +508,22 @@ GitHub Actions 的 `.github/workflows/maven.yml` 使用服务器环境的标准 
 - `.gitignore` 排除 `target/`、`out/`、IDE 文件、`data/` 和临时文件。
 - 提交使用 `feat:`、`fix:`、`test:`、`docs:`、`refactor:`、`ci:`、`chore:` 前缀；详见 `docs/4-day-plan.md` 与 `docs/git-workflow.md`。
 
-建议按以下顺序提交（实际日期、哈希以个人 GitHub 历史为准）：
+本仓库的实现阶段实际新增 10 个个人提交，按模块拆分；每次提交的精确时间、完整哈希、GitHub 链接、增删行数和涉及文件见 [`COMMITS.md`](COMMITS.md)。提交顺序如下：
 
 ```text
 docs: add four-day plan and design notes
 build: adopt Maven standard project layout
-refactor: replace string command words with CommandWord enum
-feat: add Item and room inventory
-feat: add Player inventory and carrying limit
-feat: add look, items, take, drop and eat commands
-feat: add multi-level back history and teleporter
-feat: add TCP game protocol and NetworkClient
-feat: add multiplayer GameServer with login
-feat: share rooms, items and online players across sessions
-feat: add SQLite Database, password hashing and user settings
-feat: persist and restore single-player game state
-feat: add local and remote GameEndpoint implementations
-feat: add Swing GUI with game commands, login and settings
-test: cover multiplayer registration and shared world
-test: cover database, settings and save codec
-ci: add Maven build and test workflow
-docs: update README with all game modes
-docs: complete report with architecture and process
-chore: release v1.0.0
+feat: add game domain model, player and commands
+feat: add SQLite persistence, accounts and save codec
+feat: add multiplayer server, protocol and network client
+feat: add Swing GUI and multi-mode entry point
+test: add 71 unit and integration tests
+ci: add Maven workflow and remove obsolete linter
+docs: add README, report and run records
+feat: add console network client
 ```
 
-建议同时使用 Issue 记录 8 项扩展，在提交信息中通过 `Refs #n`/`Closes #n` 关联；最终打 `v1.0.0` 标签。
+GitHub 仓库中已按 8 项扩展建立 Issue #1—#8，并完成一次成功的 `Java CI with Maven` 运行。后续提交（包括提交记录文档、截图和可能的修正）会继续追加在 `master` 上；完整列表以 [GitHub Commits](https://github.com/qunosd/world-of-zuul-1-template/commits/master) 为准。全部验收后可创建 `v1.0.0` 标签。
 
 ## 8. 遇到的问题与解决
 

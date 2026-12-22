@@ -1,9 +1,17 @@
 # World of Zuul
 
+[![Java CI with Maven](https://github.com/qunosd/world-of-zuul-1-template/actions/workflows/maven.yml/badge.svg)](https://github.com/qunosd/world-of-zuul-1-template/actions/workflows/maven.yml)
+
 基于模板仓库 [wutaise/world-of-zuul-1-template](https://github.com/wutaise/world-of-zuul-1-template) 的个人改进版。
 本项目是《软件工程实践一》的个人软件过程作业，在保留原游戏基本玩法的前提下，完成了模板 README 中列出的全部扩展方向：物品系统、玩家与背包、多级回退、传送房间、网络多人、图形界面和数据库。
 
 个人 GitHub 仓库：<https://github.com/qunosd/world-of-zuul-1-template>
+
+## 提交记录
+
+- [逐次提交的 Markdown 快照](COMMITS.md)：时间、短 SHA、提交信息、增删统计、每次提交涉及的文件；
+- [GitHub 实时 Commits 页面](https://github.com/qunosd/world-of-zuul-1-template/commits/master)：点击短 SHA 可看逐行 diff；
+- 快照可通过 `python tools/generate_commit_log.py` 重新生成。静态快照不包含生成它的最后一次提交，完整实时列表以 GitHub 为准。
 
 ## 功能总览
 
@@ -156,6 +164,8 @@ JDK 24 下 SQLite 原生库可能提示 restricted method 警告，程序仍可�
 ├── src/test/java/cn/edu/whut/sept/zuul/ # JUnit Jupiter 单元测试
 ├── pom.xml
 ├── REPORT.md
+├── COMMITS.md                        # 逐次提交的可读快照
+├── tools/generate_commit_log.py       # 从 git log 重新生成 COMMITS.md
 └── README.md
 ```
 
