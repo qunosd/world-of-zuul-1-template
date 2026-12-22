@@ -1,0 +1,57 @@
+$ REGISTER alice secret123
+[OK]
+Welcome to the World of Zuul!
+World of Zuul is a new, incredibly boring adventure game.
+Type 'help' if you need help.
+You can carry at most 5 kg.
+
+You are outside the main entrance of the university.
+Exits: east south west north
+Items:
+  book (2 kg): an old, dusty book bound in grey leather
+
+$ REGISTER bob secret123
+[OK]
+Welcome to the World of Zuul!
+World of Zuul is a new, incredibly boring adventure game.
+Type 'help' if you need help.
+You can carry at most 5 kg.
+
+You are outside the main entrance of the university.
+Exits: east south west north
+Items:
+  book (2 kg): an old, dusty book bound in grey leather
+Other players here: alice
+
+$ alice: LOOK
+[OK]
+You are outside the main entrance of the university.
+Exits: east south west north
+Items:
+  book (2 kg): an old, dusty book bound in grey leather
+Other players here: bob
+
+$ alice: TAKE book
+[OK]
+You take the book.
+
+$ bob: LOOK (book is now shared state)
+[OK]
+You are outside the main entrance of the university.
+Exits: east south west north
+Items: none
+Other players here: alice
+
+$ bob: WHO
+[OK]
+Players online:
+  alice - outside the main entrance of the university
+  bob (you) - outside the main entrance of the university
+
+$ bob: TAKE book
+[OK]
+There is no book here.
+
+$ bob: QUIT
+[BYE]
+Thank you for playing.  Good bye.

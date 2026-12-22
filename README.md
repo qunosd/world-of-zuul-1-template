@@ -1,63 +1,177 @@
-# 软件工程实训任务一：代码规范与标注
+# World of Zuul
 
-## 任务目的
-* 理解软件代码规范的重要性
-* 理解代码变化对软件质量带来的影响
-* 掌握基于Git的个人代码版本维护方法
-* 掌握MarkDown文件编写方法
+基于模板仓库 [wutaise/world-of-zuul-1-template](https://github.com/wutaise/world-of-zuul-1-template) 的个人改进版。
+本项目是《软件工程实践一》的个人软件过程作业，在保留原游戏基本玩法的前提下，完成了模板 README 中列出的全部扩展方向：物品系统、玩家与背包、多级回退、传送房间、网络多人、图形界面和数据库。
 
-## 任务内容
-* 阅读、理解和标注样例代码
-* 分析和学习代码质量特征、设计方法和编程风格
-* 运用所学方法，对开源代码进行标注
-* 对样例工程进行简单功能扩充和维护
+个人 GitHub 仓库：<https://github.com/qunosd/world-of-zuul-1-template>
 
-## 任务要求
-1. 阅读和描述样例工程
-    * fork样例工程，并clone到本地仓库；
-    * 在本地开发环境上运行样例工程，理解样例工程的代码逻辑；
-    * 精读样例工程软件代码，描述代码结构及部件组成；
-    * 以UML图描述样例工程的组成及结构图（类及类之间的关系）
-        * 可结合markdown语法和mermaid插件绘制所需图形
-    
-2. 标注样例工程中的代码
-    * 基于javadoc规范标注代码，对包、类、方法、代码片段、参数和语句等代码层次进行注释（可参考Game类的标注样例）；
-    * 注释后的代码提交到本地代码库后，同步推送到远程代码仓库；
-    * 可参考ESLint、github/super-linter等开发插件了解关于代码规范的相关知识；
-    
-3. 扩充和维护样例工程
-    * 对样例代码中的功能设计进行分析，找出若干设计缺陷和改进点，并进行修正或扩充，并集成到工程代码中；
-    * 可借助代码质量分析工具或代码规范检查工具对代码质量进行分析，发现潜在问题；
-    
-    > 提示：样例工程的代码结构存在一些可以改进的功能点，可参考下列说明进行改进：
-    >
-    > 在Game类的processCommand()方法中，当用户输入的命令被辨认出来以后，有一系列的if语句用来分派程序到不同的地方去执行。从面向对象的设计原则来看，这种解决方案不太好，因为每当要加入一个新的命令时，就得在这一堆if语句中再加入一个if分支，最终会导致这个方法的代码膨胀得极其臃肿。如何改进程序中的这个设计，使得命令的处理更模块化，且新命令的加入能更轻松？请描述你的解决思路，并对你的解决方案进行实现和测试。
+## 功能总览
 
-4. 功能扩充点
-    * 样例工程“world-of-zuul”具备最基本的程序功能，该项目具有极大的扩展空间，各位同学可选择或自行设计系统结构优化或功能扩充需求，完成3项左右的功能扩充实现；
+### 1. 游戏内容
 
-    > 可供参考的结构优化或功能扩充项包括但不限于以下内容：
-    >
-    > 1. 扩展游戏，使得一个房间里可以存放任意数量的物件，每个物件可以有一个描述和一个重量值，玩家进入一个房间后，可以通过“look”命令查看当前房间的信息以及房间内的所有物品信息；
-    > 2. 在游戏中实现一个“back”命令，玩家输入该命令后会把玩家带回上一个房间； 
-    > 3. 在游戏中实现一个更高级的“back”命令，重复使用它就可以逐层回退几个房间，直到把玩家带回到游戏的起点；
-    > 4. 在游戏中增加具有传输功能的房间，每当玩家进入这个房间，就会被随机地传输到另一个房间；
-    > 5. 在游戏中新建一个独立的Player类用来表示玩家，并实现下列功能需求：
-    >    * 一个玩家对象应该保存玩家的姓名等基本信息，也应该保存玩家当前所在的房间；
-    >    * 玩家可以随身携带任意数量的物件，但随身物品的总重量不能操过某个上限值；
-    >    * 在游戏中增加两个新的命令“take”和“drop”，使得玩家可以拾取房间内的指定物品或丢弃身上携带的某件或全部物品，当拾取新的物件时超过了玩家可携带的重量上限，系统应给出提示；
-    >    * 在游戏中增加一个新的命令“items”, 可以打印出当前房间内所有的物件及总重量，以及玩家随身携带的所有物件及总重量；
-    >    * 在某个或某些房间中随机增加一个magic cookie（魔法饼干）物件，并增加一个“eat cookie”命令，如果玩家找到并吃掉魔法饼干，就可以增长玩家的负重能力；
-    > 6. 扩充游戏基本架构，使其支持网络多人游戏模式，具备玩家登陆等功能；
-    > 7. 为单机或网络版游戏增加图形化用户界面，用过可以通过图形化界面执行游戏功能；
-    > 8. 可以为游戏增加数据库功能，用于保存游戏状态和用户设置；
-    > 9. ......
+- 文本探险：`go <方向>` 在房间之间移动。
+- 房间物品：每个房间可保存任意数量物品，物品有名称、描述、重量和是否可拾取。
+- 玩家与背包：`Player` 保存姓名、当前位置、背包和负重上限。
+- 负重限制：初始上限 5 kg，超重时禁止拾取并给出原因。
+- 魔法饼干：`cookie` 吃掉后负重上限增加 5 kg。
+- 多级回退：`back` 返回上一房间，可连续回退到起点。
+- 传送房间：从起点向北进入 `portal` 后自动传送到计算实验室。
+- `who`：查看当前所有在线玩家和所在房间；同房间的玩家也会显示在 `look` 中。
+- 完整命令：`help`、`look`、`go`、`back`、`take`、`drop`、`items`、`eat`、`who`、`quit`。
 
-5. 编写测试用例
-    * 针对功能改进和扩充，在项目结构中编写单元测试用例，对代码执行单元测试；
+### 2. 网络多人
 
+- `GameServer` 基于 TCP Socket 和文本协议，一台服务器拥有一个共享 `World`。
+- 每个连接在登录后拥有独立的 `GameSession` 和 `Player`；房间、物品和在线玩家是共享状态。
+- 支持账号注册、登录、重复登录检查和断开清理；玩家掉线时携带物品会放回当前房间。
+- 一个服务器连接多个客户端；两个玩家可以同处一室、看到对方，并共同竞争/传递房间物品。
+- `NetworkClient` 客户端库同时服务于控制台网络客户端和 Swing 图形客户端。
+- 密码使用随机盐 + PBKDF2-HMAC-SHA256 哈希后存入数据库，不保存明文。
 
-## 任务输出
-1. 以UML图表示的样例工程软件结构；
-2. 在所有源代码文件中完成源代码标注和扩充，并通过git提交到代码库；；
-3. 每位同学在项目根目录下创建一个名称为REPORT.md的文件（与README.md文件同级），以markdown语法格式编写本实训任务的报告，主要包含样例工程的代码结构分析（可以用UML类图及文字进行说明），以及自己改进的功能实现说明；
+### 3. 图形界面
+
+- Swing 图形界面支持本地新游戏、读取本地存档、保存游戏、设置和网络登录/注册。
+- 控制栏提供方向、查看、物品、返回、帮助、玩家、拿取、放下、吃掉等按钮，也可以直接输入命令。
+- 图形界面内可以启动端口 4444 的本机服务器，便于单机演示多人模式。
+- 网络客户端使用 SwingWorker 在后台读写 Socket，不阻塞事件线程。
+- 设置支持字体大小和浅色/深色主题，保存到数据库。
+
+### 4. 数据库
+
+- 使用 SQLite（`org.xerial:sqlite-jdbc`），默认文件为 `data/zuul.db`。
+- `accounts`：账号、随机盐和密码哈希。
+- `settings`：每个玩家/本地配置的字体大小和主题。
+- `saves`：单机游戏状态文本（玩家、当前位置、背包、负重、历史和每个房间的物品）。
+- 单机游戏可保存并继续；关闭程序后数据仍然存在。
+- 网络服务器使用同一 SQLite 文件保存账号和用户设置；SQLite 支持多进程访问。
+
+### 5. 工程化
+
+- Java 17、Maven、JUnit Jupiter、JaCoCo。
+- 14 个测试类、71 个测试方法，覆盖领域对象、命令解析、游戏流程、存档、数据库、网络服务器和 Swing 面板。
+- GitHub Actions 在 push / pull request 时编译、测试、生成 JaCoCo 报告并上传 artifact。
+- 生成的 fat jar 已包含 SQLite JDBC，可直接用 `java -jar` 运行。
+
+## 快速开始
+
+环境要求：JDK 17 或更高版本。
+
+Windows：
+
+```text
+.\mvnw.cmd test
+.\mvnw.cmd package
+```
+
+Linux / macOS：
+
+```text
+./mvnw test
+./mvnw package
+```
+
+Maven Wrapper 首次运行可能下载 Maven；如果本机已安装 Maven，也可以直接使用 `mvn test`。
+
+### 运行方式
+
+```text
+# 1. 原有命令行单机模式
+java -jar target/world-of-zuul-1.0.0.jar
+
+# 2. 图形界面（本地游戏 + 设置 + 存档 + 网络客户端 + 内置服务器）
+java -jar target/world-of-zuul-1.0.0.jar --gui
+
+# 3. 多人在线服务器（默认端口 4444）
+java -jar target/world-of-zuul-1.0.0.jar --server 4444
+
+# 4. 控制台联网客户端（先启动服务器）
+java -jar target/world-of-zuul-1.0.0.jar --client localhost 4444
+
+# 查看命令行帮助
+java -jar target/world-of-zuul-1.0.0.jar --help
+```
+
+JDK 24 下 SQLite 原生库可能提示 restricted method 警告，程序仍可运行；可加
+`--enable-native-access=ALL-UNNAMED` 消除提示。
+例如：`java --enable-native-access=ALL-UNNAMED -jar target/world-of-zuul-1.0.0.jar --gui`。
+
+### 网络多人演示
+
+1. 启动服务器：`java -jar target/world-of-zuul-1.0.0.jar --server 4444`；
+2. 启动第一个客户端：`--gui`，选择“网络游戏”，注册 `alice`；
+3. 启动第二个客户端：再打开一个 `--gui`，注册 `bob`（或使用 `--client`）；
+4. 两边都在起点，`look` 可以看到对方；`alice` 执行 `take book`，`bob` 的 `look` 中书本消失；`who` 可以看到所有在线玩家。
+
+控制台客户端登录时会依次询问用户名、密码以及是否注册。服务器输出在终端；按 Ctrl+C 停止。
+也可以直接运行脚本化演示记录：
+
+- [`docs/network-demo.txt`](docs/network-demo.txt)：两个在线玩家共享房间物品；
+- [`docs/network-persistence-demo.txt`](docs/network-persistence-demo.txt)：重启服务器后原账号仍可登录的 SQLite 持久化记录；
+- [`docs/console-client-demo.txt`](docs/console-client-demo.txt)：控制台联网客户端与服务器交互；
+- [`docs/sample-session.txt`](docs/sample-session.txt)：单机脚本运行记录；
+- [`docs/main-usage.txt`](docs/main-usage.txt)：命令行模式帮助。
+
+### 图形界面使用
+
+启动后主菜单：
+
+- **本地游戏（新开始）**：新建单机游戏；
+- **继续本地存档**：从 SQLite 读取上次保存的状态；
+- **网络游戏（登录 / 注册）**：输入服务器地址、端口、用户名、密码，可勾选注册新账号；
+- **启动本机服务器（端口 4444）**：在界面进程内启动服务器，然后用网络游戏连接 `localhost:4444`；
+- **界面设置**：调整字体大小和主题；
+- **退出**：关闭程序并停止内置服务器。
+
+游戏窗口的“保存游戏”仅在本地模式可用；网络模式通过服务器共享状态，不读取单机存档。
+主菜单的“本地存档”与界面设置都写入 `data/zuul.db`。数据库目录已加入 `.gitignore`，不要提交个人数据。需要重置演示数据时，停止程序后删除 `data/` 目录即可。
+
+## 目录结构
+
+```text
+.
+├── .github/workflows/maven.yml      # 编译、测试、覆盖率报告
+├── .mvn/wrapper/                    # Maven Wrapper
+├── docs/
+│   ├── 4-day-plan.md                # 四天完整开发计划
+│   ├── design-notes.md              # 设计分析与关键决策
+│   ├── git-workflow.md              # Git 操作清单
+│   ├── sample-session.txt           # 单机运行记录
+│   ├── network-demo.txt             # 两个网络玩家共享状态的记录
+│   ├── network-persistence-demo.txt # SQLite 账号跨进程持久化记录
+│   ├── console-client-demo.txt      # 控制台网络客户端记录
+│   ├── main-usage.txt               # 命令行用法输出
+│   ├── template-baseline.txt        # 改造前模板的运行记录
+│   └── screenshots/                 # 运行截图（提交前请补充）
+├── src/main/java/cn/edu/whut/sept/zuul/
+│   ├── Main.java                    # 命令行/GUI/服务器/客户端入口
+│   ├── Game.java, GameSession.java  # 单机适配器、共享世界中的玩家会话
+│   ├── World.java, Room.java        # 世界、房间、传送与物品容器
+│   ├── Player.java, Item.java, MagicCookie.java
+│   ├── Command.java, CommandWord.java, CommandWords.java, Parser.java
+│   ├── GameServer.java, NetworkClient.java, WireProtocol.java, NetworkResponse.java
+│   ├── GameEndpoint.java, LocalGameEndpoint.java, NetworkGameEndpoint.java
+│   ├── GuiApplication.java, GamePanel.java, NetworkLoginDialog.java, SettingsDialog.java
+│   ├── Database.java, PasswordHasher.java, UserSettings.java, GameStateCodec.java
+│   └── CommandResult.java
+├── src/test/java/cn/edu/whut/sept/zuul/ # JUnit Jupiter 单元测试
+├── pom.xml
+├── REPORT.md
+└── README.md
+```
+
+## 任务对应
+
+| 模板 README 中的扩展方向 | 本项目实现 |
+| --- | --- |
+| 房间存放任意数量物品，物品有描述和重量，`look` 查看 | `Item`、`Room`、`GameSession.look` |
+| `back` 返回上一个房间 | `GameSession.roomHistory`、`back` |
+| 连续 `back` 逐层回到起点 | 同上 |
+| 具有传送功能的房间 | `portal`、`Room.setTransporter`、`GameSession.goRoom` |
+| `Player`、负重上限、`take`/`drop`/`items`、魔法饼干和 `eat` | `Player`、`MagicCookie`、`GameSession` |
+| 扩展为网络多人游戏并支持玩家登录 | `GameServer`、`NetworkClient`、`Database` |
+| 为单机或网络游戏增加图形化用户界面 | `GuiApplication`、`GamePanel`、`NetworkLoginDialog`、`SettingsDialog` |
+| 数据库保存游戏状态和用户设置 | `Database`、`UserSettings`、`GameStateCodec` |
+
+## 设计与报告
+
+架构、类图、时序图、数据库设计、测试说明、Git 过程和问题反思见 [`REPORT.md`](REPORT.md)。

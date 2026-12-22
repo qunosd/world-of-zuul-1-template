@@ -1,0 +1,17 @@
+﻿Connecting to localhost:4456 ...
+Username: Password: Create new account? (y/N): Welcome to the World of Zuul!
+World of Zuul is a new, incredibly boring adventure game.
+Type 'help' if you need help.
+You can carry at most 5 kg.
+
+You are outside the main entrance of the university.
+Exits: east south west north
+Items:
+  book (2 kg): an old, dusty book bound in grey leather
+> You are outside the main entrance of the university.
+Exits: east south west north
+Items:
+  book (2 kg): an old, dusty book bound in grey leather
+> Players online:
+  alice (you) - outside the main entrance of the university
+> Thank you for playing.  Good bye.

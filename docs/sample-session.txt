@@ -1,0 +1,81 @@
+﻿
+Welcome to the World of Zuul!
+World of Zuul is a new, incredibly boring adventure game.
+Type 'help' if you need help.
+You can carry at most 5 kg.
+
+You are outside the main entrance of the university.
+Exits: east south west north
+Items:
+  book (2 kg): an old, dusty book bound in grey leather
+> You are lost. You are alone. You wander
+around at the university.
+
+Your command words are:
+go help quit look back take drop items eat who
+
+Use 'go <direction>' to move, 'look' to inspect the room,
+'take <item>' / 'drop <item>' to handle items,
+'back' to retreat and 'who' to list online players.
+> You are outside the main entrance of the university.
+Exits: east south west north
+Items:
+  book (2 kg): an old, dusty book bound in grey leather
+> You take the book.
+> You are in a lecture theatre.
+Exits: west
+Items:
+  lantern (2 kg): a brass lantern with a warm glow
+> You take the lantern.
+> You are outside the main entrance of the university.
+Exits: east south west north
+Items: none
+> You are in the campus pub.
+Exits: east
+Items:
+  mug (3 kg): a heavy ceramic beer mug
+> You cannot carry the mug. You would exceed your weight limit of 5 kg.
+> You are outside the main entrance of the university.
+Exits: east south west north
+Items: none
+> You are in a computing lab.
+Exits: north east
+Items:
+  key (1 kg): a small brass key
+  cookie (1 kg): a magic cookie that smells of cinnamon
+> Items in this room:
+  key (1 kg): a small brass key
+  cookie (1 kg): a magic cookie that smells of cinnamon
+Total weight in room: 2 kg
+
+Items you are carrying:
+  book (2 kg): an old, dusty book bound in grey leather
+  lantern (2 kg): a brass lantern with a warm glow
+Total carried weight: 4/5 kg
+> You take the cookie.
+> You eat the cookie. Your carrying capacity increases by 5 kg to 10 kg.
+> You take the key.
+> You are in the computing admin office.
+Exits: west
+Items:
+  server (25 kg): a humming server rack, far too heavy to carry
+> You cannot pick up the server.
+> You go back.
+You are in a computing lab.
+Exits: north east
+Items: none
+> You go back.
+You are outside the main entrance of the university.
+Exits: east south west north
+Items: none
+> The portal hums, and you are whisked away.
+You are in a computing lab.
+Exits: north east
+Items: none
+> You go back.
+You are outside the main entrance of the university.
+Exits: east south west north
+Items: none
+> Players online:
+  Player (you) - outside the main entrance of the university
+> Thank you for playing.  Good bye.

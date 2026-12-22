@@ -1,0 +1,11 @@
+﻿Usage:
+  java -jar world-of-zuul-1.0.0.jar
+      Original single-player console mode
+  java -jar world-of-zuul-1.0.0.jar --cli
+      Same as no arguments
+  java -jar world-of-zuul-1.0.0.jar --gui
+      Swing GUI: local/online game, embedded server, settings and saves
+  java -jar world-of-zuul-1.0.0.jar --server [port]
+      Start the online multiplayer server (default port 4444)
+  java -jar world-of-zuul-1.0.0.jar --client [host] [port]
+      Start the console network client (default localhost:4444)
