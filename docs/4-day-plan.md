@@ -68,7 +68,7 @@ feat: add look, items, take, drop and eat commands
 feat: add multi-level back history and teleporter
 test: cover core gameplay rules
 ```
-**Day 1 验收：** `mvn test` 通过核心玩法测试；命令行能演示拿书、超重失败、吃饼干、连续 `back`、传送。
+**Day 1 验收：** `mvn test` 通过核心玩法测试；命令行能演示拿书、超重失败、吃饼干、连续 `back`、传送。实际验收记录见 [`docs/acceptance/day-01.md`](acceptance/day-01.md)。
 
 ## 四、Day 2：12 月 24 日（网络多人完整跑通）
 

@@ -1,0 +1,42 @@
+﻿
+Welcome to the World of Zuul!
+World of Zuul is a new, incredibly boring adventure game.
+Type 'help' if you need help.
+You can carry at most 5 kg.
+
+You are outside the main entrance of the university.
+Exits: east south west north
+Items:
+  book (2 kg): an old, dusty book bound in grey leather
+> You are outside the main entrance of the university.
+Exits: east south west north
+Items:
+  book (2 kg): an old, dusty book bound in grey leather
+> You take the book.
+> The portal hums, and you are whisked away.
+You are in a computing lab.
+Exits: north east
+Items:
+  key (1 kg): a small brass key
+  cookie (1 kg): a magic cookie that smells of cinnamon
+> You go back.
+You are outside the main entrance of the university.
+Exits: east south west north
+Items: none
+> You are in a computing lab.
+Exits: north east
+Items:
+  key (1 kg): a small brass key
+  cookie (1 kg): a magic cookie that smells of cinnamon
+> You take the cookie.
+> You eat the cookie. Your carrying capacity increases by 5 kg to 10 kg.
+> You take the key.
+> Items in this room:
+  none
+Total weight in room: 0 kg
+
+Items you are carrying:
+  book (2 kg): an old, dusty book bound in grey leather
+  key (1 kg): a small brass key
+Total carried weight: 3/10 kg
+> Thank you for playing.  Good bye.
