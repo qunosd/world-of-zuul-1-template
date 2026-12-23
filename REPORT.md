@@ -498,7 +498,7 @@ BUILD SUCCESS
 ```
 
 GitHub Actions 的 `.github/workflows/maven.yml` 使用服务器环境的标准 `mvn -B verify`，并上传 `target/site/jacoco` 报告。
-Day 1 的命令行走查和 Issue #1—#5 验收记录见 [`docs/acceptance/day-01.md`](docs/acceptance/day-01.md)。
+Day 1 的命令行走查和 Issue #1—#4 验收记录见 [`docs/acceptance/day-01.md`](docs/acceptance/day-01.md)。
 
 ## 7. 代码规范与工程过程
 

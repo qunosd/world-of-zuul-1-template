@@ -2,7 +2,7 @@
 
 - 验收基线：`ac0c548`（`docs: add readable commit history`）
 - 对应计划：四天计划中的 Day 1——核心玩法全部跑通
-- 对应 Issue：GitHub Issue #1—#5
+- 对应 Issue：GitHub Issue #1—#4
 
 ## 1. 验收目标
 
@@ -76,9 +76,8 @@ quit
 | Issue | 验收项 | 结论 | 代码 / 测试证据 |
 | --- | --- | --- | --- |
 | #1 | Item、房间物品、`look` | 通过 | `Item`、`Room.getLongDescription`、`GameSession.look`；`ItemTest`、`RoomTest`、`GameTest` |
-| #2 | `back` 返回上一房间 | 通过 | `GameSession.goBack`、`roomHistory` |
-| #3 | 连续 `back` 回到起点 | 通过 | `GameTest.shouldBackTrackThroughMultipleRooms` |
+| #2 | Player、负重、`take`/`drop`/`items`、魔法饼干 | 通过 | `Player`、`MagicCookie`、`GameSession` 各命令；`GameTest`、`PlayerTest` |
+| #3 | `back` 与连续 `back` | 通过 | `GameSession.goBack`、`roomHistory`、`GameTest.shouldBackTrackThroughMultipleRooms` |
 | #4 | 传送房间 | 通过 | `World.createDefault` 中 `portal -> lab`、`GameSession.goRoom`、`GameTest.shouldTeleportWhenEnteringPortal` |
-| #5 | Player、负重、`take`/`drop`/`items`、魔法饼干 | 通过 | `Player`、`MagicCookie`、`GameSession` 各命令；`GameTest`、`PlayerTest` |
 
-Day 1 核心验收通过。Issue #1—#5 在验收后关闭，Issue #6—#8 留给后续开发日继续验证。
+Day 1 核心验收通过。Issue #1—#4 在验收后关闭，Issue #5—#8（网络多人、GUI、SQLite、存档）留给后续开发日继续验证。
