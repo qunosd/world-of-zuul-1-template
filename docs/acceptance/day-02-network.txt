@@ -1,0 +1,123 @@
+$ REGISTER alice secret123
+[OK]
+Welcome to the World of Zuul!
+World of Zuul is a new, incredibly boring adventure game.
+Type 'help' if you need help.
+You can carry at most 5 kg.
+
+You are outside the main entrance of the university.
+Exits: east south west north
+Items:
+  book (2 kg): an old, dusty book bound in grey leather
+
+$ REGISTER bob secret123
+[OK]
+Welcome to the World of Zuul!
+World of Zuul is a new, incredibly boring adventure game.
+Type 'help' if you need help.
+You can carry at most 5 kg.
+
+You are outside the main entrance of the university.
+Exits: east south west north
+Items:
+  book (2 kg): an old, dusty book bound in grey leather
+Other players here: alice
+
+$ REGISTER alice again (expected ERROR)
+[ERROR]
+Username already exists.
+
+$ LOGIN alice wrong-password (expected ERROR)
+[ERROR]
+Invalid username or password.
+
+$ LOGIN alice while online (expected ERROR)
+[ERROR]
+That account is already online.
+
+$ alice: LOOK
+[OK]
+You are outside the main entrance of the university.
+Exits: east south west north
+Items:
+  book (2 kg): an old, dusty book bound in grey leather
+Other players here: bob
+
+$ alice: TAKE book
+[OK]
+You take the book.
+
+$ bob: LOOK (book is shared state)
+[OK]
+You are outside the main entrance of the university.
+Exits: east south west north
+Items: none
+Other players here: alice
+
+$ bob: WHO
+[OK]
+Players online:
+  alice - outside the main entrance of the university
+  bob (you) - outside the main entrance of the university
+
+$ bob: GO east
+[OK]
+You are in a lecture theatre.
+Exits: west
+Items:
+  lantern (2 kg): a brass lantern with a warm glow
+
+$ alice: LOOK after bob moves
+[OK]
+You are outside the main entrance of the university.
+Exits: east south west north
+Items: none
+
+$ bob: BACK
+[OK]
+You go back.
+You are outside the main entrance of the university.
+Exits: east south west north
+Items: none
+Other players here: alice
+
+$ alice: LOOK after bob returns
+[OK]
+You are outside the main entrance of the university.
+Exits: east south west north
+Items: none
+Other players here: bob
+
+$ bob: TAKE book while alice holds it (expected no book)
+[OK]
+There is no book here.
+
+$ alice: DROP book
+[OK]
+You drop the book.
+
+$ bob: TAKE book after alice drops it
+[OK]
+You take the book.
+
+$ alice: LOOK after bob takes book
+[OK]
+You are outside the main entrance of the university.
+Exits: east south west north
+Items: none
+Other players here: bob
+
+$ bob: QUIT
+[BYE]
+Thank you for playing.  Good bye.
+
+$ alice: LOOK after bob quits (carried book returns)
+[OK]
+You are outside the main entrance of the university.
+Exits: east south west north
+Items:
+  book (2 kg): an old, dusty book bound in grey leather
+
+$ alice: QUIT
+[BYE]
+Thank you for playing.  Good bye.

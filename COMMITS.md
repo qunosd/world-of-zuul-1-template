@@ -1,13 +1,13 @@
 # GitHub 提交记录
 
 > 本文件由 `tools/generate_commit_log.py` 根据 Git 历史自动生成，便于在仓库中直接查看每次提交。
-> 这是生成时的快照（基准提交 `ac0c548`）；Git 无法把生成本文件的提交自身哈希写进文件，
+> 这是生成时的快照（基准提交 `3d8f2e1`）；Git 无法把生成本文件的提交自身哈希写进文件，
 > 因此最新提交请以 GitHub 的 [Commits 页面](https://github.com/qunosd/world-of-zuul-1-template/commits/master) 为准。
 
 - 个人仓库：https://github.com/qunosd/world-of-zuul-1-template
 - 默认分支：`master`
 - 上游模板原有提交：3 个（作者 Zukai Tang，2021 年）
-- 本次个人实践提交：11 个（作者 qunosd，2026-12-22）
+- 本次个人实践提交：13 个（作者 qunosd，2026-12-22）
 - 提交关系：线性历史，没有合并提交
 - 完整历史与 diff：[GitHub Commits](https://github.com/qunosd/world-of-zuul-1-template/commits/master)
 - 自动检查：[GitHub Actions](https://github.com/qunosd/world-of-zuul-1-template/actions)
@@ -27,6 +27,8 @@
 | 9 | 2026-12-22 23:51:26 | [74bbf0a](https://github.com/qunosd/world-of-zuul-1-template/commit/74bbf0a5fa34e6e985134e55afa07563e46339a5) | docs: add README, report and run records | 9 files, +1037/-63 |
 | 10 | 2026-12-22 23:51:51 | [4b9d0fb](https://github.com/qunosd/world-of-zuul-1-template/commit/4b9d0fbcfc1c2012dc7177d51c59b614f66056bd) | feat: add console network client | 1 file, +102/-0 |
 | 11 | 2026-12-23 00:05:07 | [ac0c548](https://github.com/qunosd/world-of-zuul-1-template/commit/ac0c548e54cf0eca080eb4887e525d0044672230) | docs: add readable commit history | 4 files, +339/-20 |
+| 12 | 2026-12-23 13:25:14 | [d601c08](https://github.com/qunosd/world-of-zuul-1-template/commit/d601c08774d62cb8d48ed26966bc12401934f8e7) | docs: add day 1 acceptance record | 6 files, +144/-3 |
+| 13 | 2026-12-23 13:30:40 | [3d8f2e1](https://github.com/qunosd/world-of-zuul-1-template/commit/3d8f2e16d15d7f06b16f271bd7225f8e1db7d30b) | docs: correct Day 1 issue mapping | 2 files, +5/-6 |
 
 ### 每次提交涉及的文件
 
@@ -167,6 +169,26 @@
 - `README.md` (+10/-0)
 - `REPORT.md` (+11/-20)
 - `tools/generate_commit_log.py` (+141/-0)
+
+</details>
+
+<details>
+<summary><code>d601c08</code> · docs: add day 1 acceptance record（6 个文件，+144/-3）</summary>
+
+- `COMMITS.md` (+13/-2)
+- `README.md` (+3/-0)
+- `REPORT.md` (+1/-0)
+- `docs/4-day-plan.md` (+1/-1)
+- `docs/acceptance/day-01-cli.txt` (+42/-0)
+- `docs/acceptance/day-01.md` (+84/-0)
+
+</details>
+
+<details>
+<summary><code>3d8f2e1</code> · docs: correct Day 1 issue mapping（2 个文件，+5/-6）</summary>
+
+- `REPORT.md` (+1/-1)
+- `docs/acceptance/day-01.md` (+4/-5)
 
 </details>
 

@@ -100,7 +100,7 @@ feat: share rooms, items and online players across sessions
 test: cover multiplayer registration and shared world
 ```
 
-**Day 2 验收：** 打开服务器，两个客户端分别注册 `alice`、`bob`；两边都看到对方，`alice` 拿走 book 后 `bob` 的 `look` 不再显示 book。
+**Day 2 验收：** 打开服务器，两个客户端分别注册 `alice`、`bob`；两边都看到对方，`alice` 拿走 book 后 `bob` 的 `look` 不再显示 book。实际验收记录见 [`docs/acceptance/day-02.md`](acceptance/day-02.md)。
 
 ## 五、Day 3：12 月 25 日（数据库 + 图形界面）
 

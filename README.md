@@ -119,6 +119,7 @@ JDK 24 下 SQLite 原生库可能提示 restricted method 警告，程序仍可�
 - [`docs/sample-session.txt`](docs/sample-session.txt)：单机脚本运行记录；
 - [`docs/main-usage.txt`](docs/main-usage.txt)：命令行模式帮助。
 - [`docs/acceptance/day-01.md`](docs/acceptance/day-01.md)：Day 1 核心玩法验收记录。
+- [`docs/acceptance/day-02.md`](docs/acceptance/day-02.md)：Day 2 多人在线验收记录。
 
 ### 图形界面使用
 
@@ -152,6 +153,8 @@ JDK 24 下 SQLite 原生库可能提示 restricted method 警告，程序仍可�
 │   ├── template-baseline.txt        # 改造前模板的运行记录
 │   ├── acceptance/day-01.md         # Day 1 验收记录
 │   ├── acceptance/day-01-cli.txt    # Day 1 命令行验收输出
+│   ├── acceptance/day-02.md         # Day 2 网络多人验收记录
+│   ├── acceptance/day-02-network.txt # Day 2 双客户端透明记录
 │   └── screenshots/                 # 运行截图（提交前请补充）
 ├── src/main/java/cn/edu/whut/sept/zuul/
 │   ├── Main.java                    # 命令行/GUI/服务器/客户端入口
