@@ -141,7 +141,7 @@ feat: support saving and loading local games from the GUI
 test: add Swing panel smoke test
 ```
 
-**Day 3 验收：** `java -jar target/world-of-zuul-1.0.0.jar --gui` 能打开主菜单；本地新游戏、保存、读取、设置、联网登录均能演示；`data/zuul.db` 有数据。
+**Day 3 验收：** `java -jar target/world-of-zuul-1.0.0.jar --gui` 能打开主菜单；本地新游戏、保存、读取、设置、联网登录均能演示；`data/zuul.db` 有数据。实际验收记录见 [`docs/acceptance/day-03.md`](acceptance/day-03.md)。
 
 ## 六、Day 4：12 月 26 日（全功能集成、CI、报告、发布）
 

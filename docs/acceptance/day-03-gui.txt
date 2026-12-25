@@ -1,0 +1,5 @@
+GUI smoke test: World of Zuul Swing application
+launched=True
+windowTitle=World of Zuul
+responding=True
+pid=25580

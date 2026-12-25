@@ -1,0 +1,17 @@
+﻿== write process ==
+register=true
+authenticate=true
+saved settings: fontSize=22, theme=dark
+saved game: room=office, history=lab>outside, inventory=book,key, maxWeight=10
+accountExists=true
+WRITE_OK
+== read process (fresh JVM, same SQLite file) ==
+authenticate=true
+loaded settings: fontSize=22, theme=dark
+save found=true
+player=Day3Player
+currentRoom=office
+maxCarryWeight=10
+inventory=book,key
+history=lab>outside
+READ_OK
