@@ -1,6 +1,24 @@
 # 验收截图
 
-## 已提供
+## GUI 截图
+
+以下 7 张截图由本人在本机启动 `--gui` 后，用 Windows 截图工具采集，均为 1542×1161 的 PNG：
+
+| 文件 | 内容 |
+| --- | --- |
+| [`gui-main-menu.png`](gui-main-menu.png) | 主菜单：本地游戏、继续本地存档、网络游戏、启动本机服务器、界面设置、退出 |
+| [`gui-local-game.png`](gui-local-game.png) | 本地单机窗口：欢迎文本、`look`、`take book`、`items`，显示 `2/5 kg` |
+| [`gui-portal-back.png`](gui-portal-back.png) | 本地单机：`go north` 进入传送后的计算实验室，`back` 返回起点 |
+| [`gui-unpickable-server.png`](gui-unpickable-server.png) | 不可拾取物品提示：`take server` → `You cannot pick up the server.`；同时显示重复拿书提示 |
+| [`gui-save-game.png`](gui-save-game.png) | 保存游戏成功：`Game saved to database.` |
+| [`gui-load-settings-light.png`](gui-load-settings-light.png) | 读取存档成功：`Loaded saved game.`；浅色主题下打开界面设置，字体大小 25 |
+| [`gui-settings-dark.png`](gui-settings-dark.png) | 深色主题已应用，界面设置对话框显示 `dark`、字体大小 25；读取存档后 `back` 等按钮仍可用 |
+
+网络登录对话框和两个 GUI 玩家同屏的截图尚未手工采集；在线多人的实际行为由 Day 2 的真实双客户端记录 [`docs/acceptance/day-02-network.txt`](../acceptance/day-02-network.txt) 和 `GameServerTest` 覆盖。
+
+## GitHub 页面截图
+
+以下 2 张为 2026-12-26 通过桌面浏览器采集：
 
 | 文件 | 内容 |
 | --- | --- |
@@ -9,7 +27,7 @@
 
 ## 其他运行证据
 
-以下内容以可复现的文本输出和测试形式保存在仓库中，避免再次依赖手工截图：
+以下内容以可复现的文本输出和测试形式保存在仓库中：
 
 - 命令行过关与超重场景：`docs/sample-session.txt`、`docs/acceptance/day-01-cli.txt`；
 - 单机物品、传送、回退、吃魔法饼干：`docs/sample-session.txt` 和 `GameTest`；
@@ -18,4 +36,4 @@
 - GUI 实际启动进程状态：`docs/acceptance/day-03-gui.txt`；
 - 自动化测试与 CI：`src/test/`、`.github/workflows/maven.yml`、README 中的 CI badge。
 
-Swing 图形界面的逐按钮视觉截图未自动采集：本机桌面自动化工具未能获得 Java 窗口的访问授权；GUI 启动已通过实际进程状态记录，交互逻辑由 `GamePanelTest`、`LocalGameEndpoint` 测试和 GUI 后端结构验证。需要像素级界面截图时，可在本机启动 `--gui` 后手动补充到本目录。
+GUI 启动与交互逻辑还由 `docs/acceptance/day-03-gui.txt`、`GamePanelTest`、`LocalGameEndpoint` 后端结构测试及上述手工截图共同佐证。

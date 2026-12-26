@@ -1,13 +1,13 @@
 # GitHub 提交记录
 
 > 本文件由 `tools/generate_commit_log.py` 根据 Git 历史自动生成，便于在仓库中直接查看每次提交。
-> 这是生成时的快照（基准提交 `d3532f5`）；Git 无法把生成本文件的提交自身哈希写进文件，
+> 这是生成时的快照（基准提交 `2891c92`）；Git 无法把生成本文件的提交自身哈希写进文件，
 > 因此最新提交请以 GitHub 的 [Commits 页面](https://github.com/qunosd/world-of-zuul-1-template/commits/master) 为准。
 
 - 个人仓库：https://github.com/qunosd/world-of-zuul-1-template
 - 默认分支：`master`
 - 上游模板原有提交：3 个（作者 Zukai Tang，2021 年）
-- 本次个人实践提交：15 个（作者 qunosd，2026-12-22）
+- 本次个人实践提交：16 个（作者 qunosd，2026-12-22）
 - 提交关系：线性历史，没有合并提交
 - 完整历史与 diff：[GitHub Commits](https://github.com/qunosd/world-of-zuul-1-template/commits/master)
 - 自动检查：[GitHub Actions](https://github.com/qunosd/world-of-zuul-1-template/actions)
@@ -31,6 +31,7 @@
 | 13 | 2026-12-23 13:30:40 | [3d8f2e1](https://github.com/qunosd/world-of-zuul-1-template/commit/3d8f2e16d15d7f06b16f271bd7225f8e1db7d30b) | docs: correct Day 1 issue mapping | 2 files, +5/-6 |
 | 14 | 2026-12-24 17:04:38 | [6ca0c2b](https://github.com/qunosd/world-of-zuul-1-template/commit/6ca0c2bffac33a6f4aeb78447a6d90e437f2b0e2) | docs: add day 2 network acceptance record | 6 files, +239/-3 |
 | 15 | 2026-12-25 12:10:12 | [d3532f5](https://github.com/qunosd/world-of-zuul-1-template/commit/d3532f5de35ab4fcc2e6da36e9b856ed8a5972a7) | docs: add day 3 database and GUI acceptance record | 7 files, +161/-3 |
+| 16 | 2026-12-26 23:48:20 | [2891c92](https://github.com/qunosd/world-of-zuul-1-template/commit/2891c9219f52ddf0fbdbc432c46cca023ecc73e1) | docs: finalize report and day 4 acceptance record | 8 files, +122/-19 |
 
 ### 每次提交涉及的文件
 
@@ -216,6 +217,20 @@
 - `docs/acceptance/day-03-database.txt` (+17/-0)
 - `docs/acceptance/day-03-gui.txt` (+5/-0)
 - `docs/acceptance/day-03.md` (+118/-0)
+
+</details>
+
+<details>
+<summary><code>2891c92</code> · docs: finalize report and day 4 acceptance record（8 个文件，+122/-19）</summary>
+
+- `COMMITS.md` (+16/-2)
+- `README.md` (+3/-1)
+- `REPORT.md` (+7/-2)
+- `docs/4-day-plan.md` (+2/-0)
+- `docs/acceptance/day-04.md` (+75/-0)
+- `docs/screenshots/README.md` (+19/-14)
+- `docs/screenshots/day-3-actions-green.png` (+0/-0)
+- `docs/screenshots/day-3-commit-history.png` (+0/-0)
 
 </details>
 

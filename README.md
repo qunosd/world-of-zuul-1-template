@@ -123,6 +123,7 @@ JDK 24 下 SQLite 原生库可能提示 restricted method 警告，程序仍可�
 - [`docs/acceptance/day-02.md`](docs/acceptance/day-02.md)：Day 2 多人在线验收记录。
 - [`docs/acceptance/day-03.md`](docs/acceptance/day-03.md)：Day 3 数据库与图形界面验收记录。
 - [`docs/acceptance/day-04.md`](docs/acceptance/day-04.md)：Day 4 最终回归与发布记录。
+- [`docs/screenshots/README.md`](docs/screenshots/README.md)：GUI 与 GitHub 验收截图索引。
 
 ### 图形界面使用
 
