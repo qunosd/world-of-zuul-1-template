@@ -413,7 +413,7 @@ Other players here: alice
 - **设置对话框**：字体大小 12—32，主题 `light` / `dark`，保存到 SQLite。
 - **本地存档**：保存按钮调用 `LocalGameEndpoint.exportState()` 写入 SQLite；主菜单“继续本地存档”读取并恢复，恢复后 `back` 仍可用。
 
-实际启动验证：`javaw -jar target/world-of-zuul-1.0.0.jar --gui` 成功创建标题为 `World of Zuul`、处于响应状态的窗口；`GamePanelTest` 在测试中构造 Swing 面板并验证欢迎输出、主题应用和本地命令。随后已由本人手动补充 7 张 GUI 截图（主菜单、本地游戏、传送/回退、不可拾取提示、保存成功、读取存档与浅色/深色设置），见 [`docs/screenshots/README.md`](docs/screenshots/README.md)。
+实际启动验证：`javaw -jar target/world-of-zuul-1.0.0.jar --gui` 成功创建标题为 `World of Zuul`、处于响应状态的窗口；`GamePanelTest` 在测试中构造 Swing 面板并验证欢迎输出、主题应用和本地命令。随后已由本人手动补充 11 张 GUI 截图：7 张本地单机截图（主菜单、本地游戏、传送/回退、不可拾取提示、保存成功、读取存档与浅色/深色设置）和 4 张网络多人截图（登录对话框、`net_alice26` 登录成功、两个 GUI 玩家同屏、共享物品状态），见 [`docs/screenshots/README.md`](docs/screenshots/README.md)。
 
 ### 5.5 数据库表
 
@@ -600,4 +600,4 @@ java -jar target/world-of-zuul-1.0.0.jar --client localhost 4444
 - `docs/screenshots/README.md`
 - `docs/screenshots/day-3-actions-green.png`
 - `docs/screenshots/day-3-commit-history.png`
-- `docs/screenshots/gui-*.png`（7 张 GUI 验收截图）
+- `docs/screenshots/gui-*.png`（11 张 GUI 验收截图）

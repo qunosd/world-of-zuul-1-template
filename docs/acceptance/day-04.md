@@ -46,12 +46,12 @@ Finished at: 2026-12-26T23:46:29+08:00
 - `README.md`：完整功能、运行模式、操作示例、目录结构、任务对应表、CI badge；
 - `REPORT.md`：原始工程分析、架构图、类图、网络/数据库/GUI 设计、测试、过程、反思；
 - `COMMITS.md`：由 `tools/generate_commit_log.py` 生成的逐次提交快照，包含时间、短 SHA、说明、统计和涉及文件；
-- `docs/screenshots/`：GitHub Actions 绿色页面、GitHub Commits 页面截图（Day 3 结束时快照）和 7 张本人手动采集的 GUI 截图；
+- `docs/screenshots/`：GitHub Actions 绿色页面、GitHub Commits 页面截图（Day 3 结束时快照）和 11 张本人手动采集的 GUI 截图；
 - `docs/acceptance/`：四天验收记录和可复现的文本证据；
 - `docs/template-baseline.txt`：改造前模板运行记录；
 - GitHub Issues #1—#8 和 Actions 运行历史：外部过程证据。
 
-截图索引与说明见 [`docs/screenshots/README.md`](../screenshots/README.md)。Day 4 后续（2026-12-27）：本人已手动补充 7 张 GUI 截图，覆盖主菜单、本地单机、传送与 `back`、不可拾取提示、保存成功、读取存档、浅色/深色设置。网络登录对话框和两个 GUI 玩家同屏截图尚未采集；网络登录与共享世界仍由 Day 2 的真实双客户端记录和 `GameServerTest` 佐证。
+截图索引与说明见 [`docs/screenshots/README.md`](../screenshots/README.md)。Day 4 后续（2026-12-27）：本人已手动补充 11 张 GUI 截图。其中 7 张覆盖本地单机的主菜单、传送与 `back`、不可拾取提示、保存成功、读取存档、浅色/深色设置；另外 4 张网络截图覆盖登录对话框、`net_alice26` 登录成功、两个 GUI 玩家同屏（互相能看到对方）以及共享物品状态（`net_bob26` 执行 `take book` 后 `net_alice26` 的 `look` 显示 `Items: none`）。网络 GUI 观察与 Day 2 的原始透明记录和 `GameServerTest` 一致。
 
 截图和索引通过 `v1.0.0` 标签之后的文档提交补充，已发布的版本标签保持不动。
 

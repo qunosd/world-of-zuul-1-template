@@ -1,13 +1,13 @@
 # GitHub 提交记录
 
 > 本文件由 `tools/generate_commit_log.py` 根据 Git 历史自动生成，便于在仓库中直接查看每次提交。
-> 这是生成时的快照（基准提交 `2891c92`）；Git 无法把生成本文件的提交自身哈希写进文件，
+> 这是生成时的快照（基准提交 `631dc46`）；Git 无法把生成本文件的提交自身哈希写进文件，
 > 因此最新提交请以 GitHub 的 [Commits 页面](https://github.com/qunosd/world-of-zuul-1-template/commits/master) 为准。
 
 - 个人仓库：https://github.com/qunosd/world-of-zuul-1-template
 - 默认分支：`master`
 - 上游模板原有提交：3 个（作者 Zukai Tang，2021 年）
-- 本次个人实践提交：16 个（作者 qunosd，2026-12-22）
+- 本次个人实践提交：17 个（作者 qunosd，2026-12-22）
 - 提交关系：线性历史，没有合并提交
 - 完整历史与 diff：[GitHub Commits](https://github.com/qunosd/world-of-zuul-1-template/commits/master)
 - 自动检查：[GitHub Actions](https://github.com/qunosd/world-of-zuul-1-template/actions)
@@ -32,6 +32,7 @@
 | 14 | 2026-12-24 17:04:38 | [6ca0c2b](https://github.com/qunosd/world-of-zuul-1-template/commit/6ca0c2bffac33a6f4aeb78447a6d90e437f2b0e2) | docs: add day 2 network acceptance record | 6 files, +239/-3 |
 | 15 | 2026-12-25 12:10:12 | [d3532f5](https://github.com/qunosd/world-of-zuul-1-template/commit/d3532f5de35ab4fcc2e6da36e9b856ed8a5972a7) | docs: add day 3 database and GUI acceptance record | 7 files, +161/-3 |
 | 16 | 2026-12-26 23:48:20 | [2891c92](https://github.com/qunosd/world-of-zuul-1-template/commit/2891c9219f52ddf0fbdbc432c46cca023ecc73e1) | docs: finalize report and day 4 acceptance record | 8 files, +122/-19 |
+| 17 | 2026-12-27 02:30:39 | [631dc46](https://github.com/qunosd/world-of-zuul-1-template/commit/631dc46d755e87495ccec739a226553409f2b6bd) | docs: add GUI acceptance screenshots | 13 files, +46/-9 |
 
 ### 每次提交涉及的文件
 
@@ -231,6 +232,25 @@
 - `docs/screenshots/README.md` (+19/-14)
 - `docs/screenshots/day-3-actions-green.png` (+0/-0)
 - `docs/screenshots/day-3-commit-history.png` (+0/-0)
+
+</details>
+
+<details>
+<summary><code>631dc46</code> · docs: add GUI acceptance screenshots（13 个文件，+46/-9）</summary>
+
+- `COMMITS.md` (+17/-2)
+- `README.md` (+1/-0)
+- `REPORT.md` (+2/-1)
+- `docs/acceptance/day-03.md` (+1/-1)
+- `docs/acceptance/day-04.md` (+4/-2)
+- `docs/screenshots/README.md` (+21/-3)
+- `docs/screenshots/gui-load-settings-light.png` (+0/-0)
+- `docs/screenshots/gui-local-game.png` (+0/-0)
+- `docs/screenshots/gui-main-menu.png` (+0/-0)
+- `docs/screenshots/gui-portal-back.png` (+0/-0)
+- `docs/screenshots/gui-save-game.png` (+0/-0)
+- `docs/screenshots/gui-settings-dark.png` (+0/-0)
+- `docs/screenshots/gui-unpickable-server.png` (+0/-0)
 
 </details>
 
