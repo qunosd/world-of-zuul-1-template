@@ -6,6 +6,7 @@
 本项目是《软件工程实践一》的个人软件过程作业，在保留原游戏基本玩法的前提下，完成了模板 README 中列出的全部扩展方向：物品系统、玩家与背包、多级回退、传送房间、网络多人、图形界面和数据库。
 
 个人 GitHub 仓库：<https://github.com/qunosd/world-of-zuul-1-template>
+当前发布版本：`v1.0.0`（2026-12-26）
 
 ## 提交记录
 
@@ -121,6 +122,7 @@ JDK 24 下 SQLite 原生库可能提示 restricted method 警告，程序仍可�
 - [`docs/acceptance/day-01.md`](docs/acceptance/day-01.md)：Day 1 核心玩法验收记录。
 - [`docs/acceptance/day-02.md`](docs/acceptance/day-02.md)：Day 2 多人在线验收记录。
 - [`docs/acceptance/day-03.md`](docs/acceptance/day-03.md)：Day 3 数据库与图形界面验收记录。
+- [`docs/acceptance/day-04.md`](docs/acceptance/day-04.md)：Day 4 最终回归与发布记录。
 
 ### 图形界面使用
 
@@ -159,7 +161,7 @@ JDK 24 下 SQLite 原生库可能提示 restricted method 警告，程序仍可�
 │   ├── acceptance/day-03.md         # Day 3 数据库/GUI 验收记录
 │   ├── acceptance/day-03-database.txt # SQLite 跨 JVM 读写记录
 │   ├── acceptance/day-03-gui.txt    # GUI 启动进程记录
-│   └── screenshots/                 # 运行截图（提交前请补充）
+│   └── screenshots/                 # 验收截图和证据说明
 ├── src/main/java/cn/edu/whut/sept/zuul/
 │   ├── Main.java                    # 命令行/GUI/服务器/客户端入口
 │   ├── Game.java, GameSession.java  # 单机适配器、共享世界中的玩家会话

@@ -181,6 +181,8 @@ docs: complete report with architecture and process
 chore: release v1.0.0
 ```
 
+**Day 4 验收：** 最终全量回归、文档定稿、CI 截图和发布标签的实际记录见 [`docs/acceptance/day-04.md`](acceptance/day-04.md)。
+
 ## 七、建议的 8 个 GitHub Issue
 
 1. **Item, room inventory and look** — 任意数量物品、属性、描述、总重。

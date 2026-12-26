@@ -4,10 +4,11 @@
 - 基础仓库：`wutaise/world-of-zuul-1-template`
 - 个人仓库：<https://github.com/qunosd/world-of-zuul-1-template>
 - 提交记录：[COMMITS.md](COMMITS.md)
+- 当前版本：`v1.0.0`（2026-12-26）
 - 开发方式：个人独立完成
 - 技术栈：Java 17、Maven、JUnit Jupiter、Swing、TCP Socket、SQLite、GitHub Actions
 
-> 说明：本报告是参考草稿。请在你实际完成代码、测试和提交后，按个人仓库补充运行截图、提交记录链接和实际日期；如课程或学校要求说明外部资料/AI 辅助情况，请如实标注。类图使用 Mermaid 编写，GitHub 会直接渲染。
+> 说明：本报告对应个人仓库的最终版本，内容基于实际代码、测试运行、GitHub Actions 和验收记录编写。运行与验收证据见 [`docs/acceptance/`](docs/acceptance/day-04.md)、[`docs/screenshots/`](docs/screenshots/README.md) 以及 GitHub 实时历史；如课程或学校要求说明外部资料/AI 辅助情况，请如实标注。类图使用 Mermaid 编写，GitHub 会直接渲染。
 
 ## 1. 摘要
 
@@ -501,6 +502,7 @@ GitHub Actions 的 `.github/workflows/maven.yml` 使用服务器环境的标准 
 Day 1 的命令行走查和 Issue #1—#4 验收记录见 [`docs/acceptance/day-01.md`](docs/acceptance/day-01.md)。
 Day 2 的网络多人验收记录见 [`docs/acceptance/day-02.md`](docs/acceptance/day-02.md)。
 Day 3 的 SQLite 与 GUI 验收记录见 [`docs/acceptance/day-03.md`](docs/acceptance/day-03.md)。
+Day 4 的最终回归与发布记录见 [`docs/acceptance/day-04.md`](docs/acceptance/day-04.md)。
 
 ## 7. 代码规范与工程过程
 
@@ -511,7 +513,7 @@ Day 3 的 SQLite 与 GUI 验收记录见 [`docs/acceptance/day-03.md`](docs/acce
 - `.gitignore` 排除 `target/`、`out/`、IDE 文件、`data/` 和临时文件。
 - 提交使用 `feat:`、`fix:`、`test:`、`docs:`、`refactor:`、`ci:`、`chore:` 前缀；详见 `docs/4-day-plan.md` 与 `docs/git-workflow.md`。
 
-本仓库的实现阶段实际新增 10 个个人提交，按模块拆分；每次提交的精确时间、完整哈希、GitHub 链接、增删行数和涉及文件见 [`COMMITS.md`](COMMITS.md)。提交顺序如下：
+本仓库的实现阶段实际新增 10 个个人提交，按模块拆分；之后的四天验收记录与最终发布文档也分别提交并推送。每次提交的精确时间、完整哈希、GitHub 链接、增删行数和涉及文件见 [`COMMITS.md`](COMMITS.md) 与 GitHub Commits 页面。实现阶段提交顺序如下：
 
 ```text
 docs: add four-day plan and design notes
@@ -594,4 +596,7 @@ java -jar target/world-of-zuul-1.0.0.jar --client localhost 4444
 - `docs/network-persistence-demo.txt`
 - `docs/console-client-demo.txt`
 - `docs/main-usage.txt`
+- `docs/acceptance/day-01.md`、`docs/acceptance/day-02.md`、`docs/acceptance/day-03.md`、`docs/acceptance/day-04.md`
 - `docs/screenshots/README.md`
+- `docs/screenshots/day-3-actions-green.png`
+- `docs/screenshots/day-3-commit-history.png`
